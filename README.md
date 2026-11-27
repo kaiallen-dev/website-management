@@ -27,7 +27,7 @@ Through maintaining live websites, I have gained practical experience in:
 ---
 
 # 🪼 Jellyfish
-
+https://github.com/kaiallen-dev/website-management/new/main
 Jellyfish is a live business website incorporating different areas including the salon, hub and online shop.
 
 My website-management experience has included supporting the maintenance and updating of content across the website.
@@ -38,13 +38,15 @@ The website uses a clear visual structure to direct visitors between the differe
 
 ### Homepage
 
-*Website screenshot showing the Hub, Salon and Shop sections will be added here.*
+<img width="1860" height="901" alt="Screenshot 2026-11-27 151920" src="https://github.com/user-attachments/assets/d5692132-0973-4a95-b78e-d862b6616346" />
+
 
 ### Jellyfish Collective & Shop
 
 The website also includes product and shop content requiring clear presentation of imagery and up-to-date information.
 
-*Screenshot from the Jellyfish Collective shop will be added here.*
+<img width="1846" height="893" alt="Screenshot 2026-11-27 152156" src="https://github.com/user-attachments/assets/70712071-ecb8-4022-b0d2-51abca3cb429" />
+
 
 🔗 [Visit the live Jellyfish website](https://www.jellyfishlos.com/)
 
@@ -62,7 +64,8 @@ Working with this type of website involves keeping information clearly presented
 
 The homepage provides the main introduction to the business and navigation to key areas of the website.
 
-*Homepage screenshot will be added here.*
+<img width="1855" height="905" alt="Screenshot 2026-11-27 152451" src="https://github.com/user-attachments/assets/531adf7e-34d0-409c-bdb5-2ee922ccba09" />
+
 
 ### Events & Changing Content
 
@@ -70,7 +73,8 @@ The events section demonstrates the importance of maintaining time-sensitive web
 
 Information such as event details, dates, times and supporting imagery needs to remain clear and current for website visitors.
 
-*Screenshot showing upcoming events will be added here.*
+<img width="1790" height="892" alt="Screenshot 2026-11-27 152527" src="https://github.com/user-attachments/assets/0e2519d9-1528-424c-b616-d97205e3c884" />
+
 
 🔗 [Visit the live Bits On The Side website](https://www.bitsontheside.com/)
 
