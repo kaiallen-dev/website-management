@@ -27,8 +27,8 @@ Through maintaining live websites, I have gained practical experience in:
 ---
 
 # 🪼 Jellyfish
-https://github.com/kaiallen-dev/website-management/new/main
 Jellyfish is a live business website incorporating different areas including the salon, hub and online shop.
+
 
 My website-management experience has included supporting the maintenance and updating of content across the website.
 
